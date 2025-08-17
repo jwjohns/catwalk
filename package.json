@@ -1,0 +1,21 @@
+{
+  "name": "catwalk-bun",
+  "version": "1.0.0",
+  "description": "A Bun port of the Catwalk application",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/http-server/index.ts",
+    "generate-config": "bun run src/config-generator/index.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "prom-client": "^15.1.3"
+  }
+}
